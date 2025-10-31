@@ -1,6 +1,5 @@
 #  Rule-Based Chatbot in Python
 
-##  Objective
 Create a simple chatbot using `if-elif-else` statements to simulate basic conversation and understand control flow, loops, and input handling.
 
 ##  Tools Used
